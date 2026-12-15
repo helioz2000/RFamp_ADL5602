@@ -14,10 +14,10 @@ The amplifier performs as specified in the data sheet:
 
 ---
 Gain
-![ADL5602_Gain](doc/ADL5602_Gain.bmp)
+![ADL5602_Gain](Doc/ADL5602_Gain.bmp)
 ---
 Harmonics at 400MHz
-![ADL5602_Harmonics](doc/ADL5602_H_400.bmp)
+![ADL5602_Harmonics](Doc/ADL5602_H_400.bmp)
 ---
 
 
